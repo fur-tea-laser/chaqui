@@ -1,0 +1,3 @@
+use code-quality-reference as your north star for code-quality and thoughtfulness. note the minimal cyclomatic complexity (there are almost no conditional branches in the code). note the use of functions, and the lack of classes and traditional oop techniques/concepts. note how functions are composed together. note how thoughful names are and how they are used to minimize indirection and provide clarity.
+
+when laying out html use flexbox, rather than traditional css
