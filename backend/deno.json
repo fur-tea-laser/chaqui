@@ -1,0 +1,16 @@
+{
+  "nodeModulesDir": "auto",
+  "imports": {
+    "@db/sqlite": "jsr:@db/sqlite@0.11",
+    "prisma": "npm:prisma@7.8.0",
+    "@prisma/client": "npm:@prisma/client@7.8.0",
+    "@prisma/driver-adapter-utils": "npm:@prisma/driver-adapter-utils@7.8.0"
+  },
+  "tasks": {
+    "setup": "deno task download-vfs && deno task download-engines",
+    "download-vfs": "deno run -A scripts/download-vfs.ts",
+    "download-engines": "deno run -A scripts/download-prisma-engines.ts",
+    "prisma": "PRISMA_SCHEMA_ENGINE_BINARY=$PWD/vfs/schema-engine deno run -A npm:prisma@7.8.0",
+    "test": "deno test -A tests/"
+  }
+}

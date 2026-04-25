@@ -1,4 +1,14 @@
 /code-quality-reference
 /frontend/client
+/backend/vfs
 node_modules
 .DS_Store
+
+# Backend Generated Code
+/backend/generated/
+
+# Backend Ephemeral Databases (UNIX VFS)
+/backend/dev-shadow.db*
+/backend/migrate-test.db*
+/backend/test-push.db*
+/backend/dev.db*
